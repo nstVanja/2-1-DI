@@ -57,6 +57,8 @@ Adresu za link najlakše je kopirati iz pregledača (otvori stranicu, klikni na 
     .kontejner {
         background-color: lightblue;
         text-align: center;
+        width: 600px;
+        margin: 0 auto;
     }
 
     img {
